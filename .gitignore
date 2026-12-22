@@ -17,3 +17,6 @@ backend/data/
 backup-before-education-ui-*/
 omnivoice-studio/
 !.env.example
+Hackathom-main(3)/
+omnivoice-studio/
+backup-before-education-ui-*/
